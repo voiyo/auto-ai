@@ -1,0 +1,4 @@
+# auto-ai keeps dependencies minimal on purpose.
+# Add model-provider SDKs here when you wire up adapters, e.g.:
+# openai>=1.0
+# anthropic>=0.30
